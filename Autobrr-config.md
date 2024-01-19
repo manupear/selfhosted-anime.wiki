@@ -1,0 +1,1 @@
+Once the container is up and running, create an admin user and proceed with the login.
