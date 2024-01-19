@@ -1,5 +1,3 @@
-# Configuration
-
 ### Table of contents
 
 1. [Getting started](https://github.com/shyonae/selfhosted-anime/wiki/Home)
