@@ -22,4 +22,4 @@
 
 - **Optional (_but encouraged_)**:
   - **secret management option**: in my case, I use [**Infisical Cloud**](https://infisical.com/).
-  - **backup option**: I suggest offen/docker-volume-backup, very powerful and works great.
+  - **backup option**: I suggest [offen/docker-volume-backup](https://offen.github.io/docker-volume-backup/), very powerful and works great.
