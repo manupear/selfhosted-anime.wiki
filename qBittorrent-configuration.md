@@ -1,9 +1,70 @@
-### Table of contents
+Once the container is running, log in the UI with the username and password provided in the container logs, don't forget to change them later!
 
-1. [Getting started](https://github.com/shyonae/selfhosted-anime/wiki/Home)
-2. [Building](https://github.com/shyonae/selfhosted-anime/wiki/Building)
-3. [Configuration](https://github.com/shyonae/selfhosted-anime/wiki/Configuration)
-   1. [Qbittorrent configuration](https://github.com/shyonae/selfhosted-anime/wiki/qBittorrent-configuration)
-   2. [Autobrr configuration](https://github.com/shyonae/selfhosted-anime/wiki/Autobrr-config)
-   3. [Shoko configuration](https://github.com/shyonae/selfhosted-anime/wiki/Shoko-config)
-   4. [Jellyfin configuration](https://github.com/shyonae/selfhosted-anime/wiki/Jellyfin-config)
+Your will have to apply the following configurations into Tools > Options.
+
+[[images/qbittorrent-config.png]]
+
+- When adding a torrent: ☑️ **Delete .torrent files afterwards**
+- `Saving management` section
+  - Default Torrent Management Mode: `Automatic`
+  - When Torrent Category changed: `Relocate torrent`
+  - When Default Save Path changed: `Relocate affected torrents`
+  - When Category Save Path changed: `Relocate affected torrents`
+  - Default Save Path: `/storage/downloads/torrents` (change it to your own)
+  - ☑️ Keep incomplete torrents in: `/storage/downloads/torrents/temp` (change it to your own)
+
+Scroll a bit down, and you will find the `Run external program` section, here we'll make use of a custom script created by a good friend of mine, so shoutout to Bestfast.
+
+- ☑️ Run external program on torrent finished: `python3 /config/qBittorrent/hardlinks.py "%F" "%L"`
+
+The script is the following and is called `hardlinks.py`:
+
+- It basically grabs two variables `"%F" "%L"` in input, which for qBittorrent they are `%L: Category` and `%F: Content path (same as root path for multifile torrent)` and creates an hardlink.
+
+```
+from os.path import splitdrive, split as dirsplit, basename, isdir
+import sys
+import shlex
+import subprocess
+from time import sleep
+path = sys.argv[1]
+category = sys.argv[2]
+
+allowed_categories = ["tv-anime", "movies-anime"]
+
+if category not in allowed_categories:
+    exit()
+
+allowed_folders = [
+    "tv-anime",
+    "movies-anime"
+]
+
+# The dest_folders NEED to point to the drop folders, more on them when we talk about Shoko.
+
+dest_folders = [
+    "/storage/drop/tv-anime",
+    "/storage/drop/movies-anime"
+]
+
+drive = splitdrive(path)[0]
+folder = dirsplit(path)[0].split("/")[-1]
+base = basename(path)
+print(folder)
+for x in zip(allowed_folders, dest_folders):
+    if folder in x[0]:
+        print(f"this should go to: {x[1]}")
+        print(f"folder: {folder}")
+        command = "cp -lRf "
+        command += f'"{path}" "{x[1]}"'
+        subprocess.run(shlex.split(command))
+        print(f"is this correct? {command}")
+```
+
+You'll need to create the two categories listed in the script:
+
+[[images/qbittorrent-categories.png]]
+
+[[images/qbittorrent-edit-category.png]]
+
+## NOTE: if you don't like the names "tv-anime" and "movies-anime", be sure to change EVERYTHING that mentions these two names accordingly. This goes for categories, folders, references in scripts, references in the following pages and so on.

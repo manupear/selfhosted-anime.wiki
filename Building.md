@@ -1,13 +1,3 @@
-### Table of contents
-
-1. [Getting started](https://github.com/shyonae/selfhosted-anime/wiki/Home)
-2. [Building](https://github.com/shyonae/selfhosted-anime/wiki/Building)
-3. [Configuration](https://github.com/shyonae/selfhosted-anime/wiki/Configuration)
-   1. [Qbittorrent configuration](https://github.com/shyonae/selfhosted-anime/wiki/qBittorrent-configuration)
-   2. [Autobrr configuration](https://github.com/shyonae/selfhosted-anime/wiki/Autobrr-config)
-   3. [Shoko configuration](https://github.com/shyonae/selfhosted-anime/wiki/Shoko-config)
-   4. [Jellyfin configuration](https://github.com/shyonae/selfhosted-anime/wiki/Jellyfin-config)
-
 ## Folder structure
 
 Create the folders with these commands, in this case the structure will be created _under the home folder of the current user_:
@@ -15,6 +5,7 @@ Create the folders with these commands, in this case the structure will be creat
 ```
 mkdir -p ~/storage/downloads/torrents/movies-anime
 mkdir -p ~/storage/downloads/torrents/tv-anime
+mkdir -p ~/storage/downloads/torrents/temp
 mkdir -p ~/storage/drop/movies-anime
 mkdir -p ~/storage/drop/tv-anime
 mkdir -p ~/storage/medialibrary/movies-anime

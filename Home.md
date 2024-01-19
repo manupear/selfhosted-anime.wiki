@@ -1,13 +1,3 @@
-### Table of contents
-
-1. [Getting started](https://github.com/shyonae/selfhosted-anime/wiki/Home)
-2. [Building](https://github.com/shyonae/selfhosted-anime/wiki/Building)
-3. [Configuration](https://github.com/shyonae/selfhosted-anime/wiki/Configuration)
-   1. [Qbittorrent configuration](https://github.com/shyonae/selfhosted-anime/wiki/qBittorrent-configuration)
-   2. [Autobrr configuration](https://github.com/shyonae/selfhosted-anime/wiki/Autobrr-config)
-   3. [Shoko configuration](https://github.com/shyonae/selfhosted-anime/wiki/Shoko-config)
-   4. [Jellyfin configuration](https://github.com/shyonae/selfhosted-anime/wiki/Jellyfin-config)
-
 ### Pre-requisites
 
 - Linux operating system
@@ -19,6 +9,7 @@
     storage
     ├── downloads
     │   └──torrents
+    │     ├── temp
     │     ├── movies-anime
     │     └── tv-anime
     ├── drop        # I will explain this folder later, it's very useful for Shoko Server.
@@ -29,4 +20,6 @@
         └── tv-anime
   ```
 
-- **Optional (_but encouraged_)**: **secret management option**. In my case, I use [**Infisical Cloud**](https://infisical.com/).
+- **Optional (_but encouraged_)**:
+  - **secret management option**: in my case, I use [**Infisical Cloud**](https://infisical.com/).
+  - **backup option**: I suggest offen/docker-volume-backup, very powerful and works great.
