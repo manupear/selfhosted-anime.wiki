@@ -10,6 +10,8 @@ After adding an indexer, you also have to add its `IRC`. Same points as before t
 
 - You also have `Feeds` but I don't have any indexers that use them.
 
+***
+
 Now you need to add a client, we'll use qBittorrent. Had over to the `Clients` sub-menu and `Add new client`.
 
 [[images/autobrr-client1.png]]
@@ -49,3 +51,11 @@ After the filter is imported, **disable** it for the moment and edit it. I won't
 - Move to the `Actions` menu and `Add new`:
 
 [[images/autobrr-actions.png]]
+
+You should create two download actions for both `tv-anime` and `movies-anime` and assign them to the respective filters.
+
+After this you're done! You just have to wait for your anime episode / movie to be announced and it will pop-up in the dashboard like this:
+
+[[images/autobrr-release-grab.png]]
+
+That's it for autobrr, now let's set up Shoko.
