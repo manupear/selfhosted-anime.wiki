@@ -1,4 +1,4 @@
-1. [Getting started](https://github.com/shyonae/selfhosted-anime/wiki/Home)
+1. [Home](https://github.com/shyonae/selfhosted-anime/wiki/Home)
 2. [Building](https://github.com/shyonae/selfhosted-anime/wiki/Building)
    1. [Qbittorrent configuration](https://github.com/shyonae/selfhosted-anime/wiki/qBittorrent-configuration)
    2. [Autobrr configuration](https://github.com/shyonae/selfhosted-anime/wiki/Autobrr-config)
