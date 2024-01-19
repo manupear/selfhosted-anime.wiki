@@ -126,4 +126,4 @@ networks:
 
 This will get you started and get your containers up and running, but we have to **configure** them for the magic to work.
 
-Let's move to the [Configuration](configuration.md) guide.
+You can move to the [Qbittorrent configuration](https://github.com/shyonae/selfhosted-anime/wiki/qBittorrent-configuration).
