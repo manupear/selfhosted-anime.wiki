@@ -1,7 +1,8 @@
 # Autobrr configuration
 
 ### Table of contents
-1. [Qbittorrent configuration](qbittorrent-config.md)
-2. [Autobrr configuration](autobrr-config.md)
-3. [Shoko configuration](shoko-config.md)
-4. [Jellyfin configuration](jellyfin-config.md)
+
+1. [Qbittorrent configuration](https://github.com/shyonae/selfhosted-anime/wiki/Configuration/qBittorrent-config)
+2. [Autobrr configuration](https://github.com/shyonae/selfhosted-anime/wiki/Configuration/Autobrr-config)
+3. [Shoko configuration](https://github.com/shyonae/selfhosted-anime/wiki/Configuration/Shoko-config)
+4. [Jellyfin configuration](https://github.com/shyonae/selfhosted-anime/wiki/Configuration/Jellyfin-config)

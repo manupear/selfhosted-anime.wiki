@@ -2,9 +2,9 @@
 
 ### Table of contents
 
-1. [Getting started](Getting-started.md)
-2. [Building](Building.md)
-3. [Configuration](Configuration.md)
+1. [Getting started](https://github.com/shyonae/selfhosted-anime/wiki/Home)
+2. [Building](https://github.com/shyonae/selfhosted-anime/wiki/Building)
+3. [Configuration](https://github.com/shyonae/selfhosted-anime/wiki/Configuration)
 
 ### Pre-requisites
 
