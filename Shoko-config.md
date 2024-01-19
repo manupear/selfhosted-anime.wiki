@@ -1,0 +1,1 @@
+Before you set up Shoko Server, let's install Shoko Desktop, you can download it [here](https://shokoanime.com/downloads/). Don't open it for now, we'll configure it later.
