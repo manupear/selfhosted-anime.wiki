@@ -1,11 +1,18 @@
 # Getting started
 
+### Table of contents
+
+1. [Getting started](Getting-started.md)
+2. [Building](Building.md)
+3. [Configuration](Configuration.md)
+
 ### Pre-requisites
 
 - Linux operating system
   - at the time of writing I'm using Ubuntu 22.04 LTS.
 - Docker and docker-compose installed.
 - TRaSH Guides folder structure in place (there are commands on the next page), read more [here](https://trash-guides.info/Hardlinks/How-to-setup-for/Docker/#folder-structure), this is what I will use but it can be expanded:
+
   ```
     storage
     ├── downloads
