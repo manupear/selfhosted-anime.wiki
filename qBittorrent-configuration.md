@@ -58,8 +58,8 @@ allowed_folders = [
 # The dest_folders NEED to point to the drop folders, more on them when we talk about Shoko.
 
 dest_folders = [
-    "/storage/drop/tv-anime",
-    "/storage/drop/movies-anime"
+    "/storage/drop/tv-anime",    # INTERNAL CONTAINER PATH
+    "/storage/drop/movies-anime" # INTERNAL CONTAINER PATH
 ]
 
 drive = splitdrive(path)[0]
@@ -101,6 +101,8 @@ You'll then need to create the two categories listed in the script:
 [[images/qbittorrent-categories.png]]
 
 [[images/qbittorrent-edit-category.png]]
+
+## IMPORTANT! When downloading manually, be sure to set the category!
 
 ### NOTE: if you don't like the names "tv-anime" and "movies-anime", be sure to change EVERYTHING that mentions these two names accordingly. This goes for categories, folders, references in scripts, references in the following pages and so on.
 
