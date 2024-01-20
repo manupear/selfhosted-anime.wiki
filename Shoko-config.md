@@ -61,7 +61,7 @@ Once you open the application, you will need to connect to your Shoko Server ins
 
 Go to the `Utilities` tab, then on the left go to `File Renaming`.
 
-In the script section, put the following code:
+In the script section, put the following code (provided by the lovely people on the Shoko Discord server):
 
 ```
 remove_illegal_chars = false
