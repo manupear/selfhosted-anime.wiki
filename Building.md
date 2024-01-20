@@ -23,108 +23,11 @@ sudo chmod -R a=,a+rX,u+w,g+w ~/storage
 
 ## Compose section
 
-This is a **sample** `.env` configuration to get started. Feel free to customize it and/or replace it with whatever secret management alternative you want to use.
+In the wiki's repo there are two sample files that we'll be using (`.env` and `compose.yml`) to get the containers up and running, they can be further customized based on your needs or integrated in an already existing setup.
 
-```
-PGID=1000
-PUID=1000
-TZ=Europe/Rome
-DOCKERSTORAGEDIR=/storage
-```
+- In the compose file, I make use of yaml anchors to avoid repeating code where possible.
 
-This is a **sample** compose that will work provided that you have the folder structure in place. I make use of yaml anchors to avoid repeating code where possible.
-
-```yaml
-version: "3.8"
-
-x-default-conf: &default_conf
-  restart: unless-stopped
-  networks:
-    - downloadNetwork
-
-x-default-conf-jelly: &default_conf_jelly
-  restart: unless-stopped
-  networks:
-    - jellyNetwork
-
-x-environment: &environment
-  PGID: ${PGID}
-  PUID: ${PUID}
-  TZ: ${TZ}
-
-services:
-  qbittorrent:
-    image: lscr.io/linuxserver/qbittorrent:latest
-    container_name: qbittorrent
-    environment:
-      <<: *environment
-    <<: *default_conf
-    volumes:
-      - qbittorrent:/config
-      - ${DOCKERSTORAGEDIR}:/storage
-    ports:
-      - 8080:8080
-
-  autobrr:
-    container_name: autobrr
-    image: ghcr.io/autobrr/autobrr:latest
-    environment:
-      <<: *environment
-    <<: *default_conf
-    volumes:
-      - autobrr:/config
-    ports:
-      - 7474:7474
-
-  shoko_server:
-    shm_size: 256m
-    container_name: shokoserver
-    image: shokoanime/server:daily # I personally use the 'daily' tag, but it is unstable so use the 'stable' tag if you want.
-    environment:
-      <<: *environment
-    <<: *default_conf_jelly
-    volumes:
-      - shoko:/home/shoko/.shoko
-      - ${DOCKERSTORAGEDIR}:/mnt
-    ports:
-      - 8111:8111
-
-  jellyfin:
-    container_name: jellyfin
-    image: lscr.io/linuxserver/jellyfin:latest
-    environment:
-      <<: *environment
-    <<: *default_conf_jelly
-    volumes:
-      - jellyfin:/config
-      - ${DOCKERSTORAGEDIR}/medialibrary:/data
-    ports:
-      - 8096:8096
-
-volumes:
-  jellyfin:
-    external: false
-    name: jellyfin-volume
-  autobrr:
-    external: false
-    name: autobrr-volume
-  qbittorrent:
-    external: false
-    name: qbittorrent-volume
-  shoko:
-    external: false
-    name: shoko-volume
-
-networks:
-  downloadNetwork:
-    name: downloadNetwork
-    driver: bridge
-  jellyNetwork:
-    name: jellyNetwork
-    driver: bridge
-```
-
-### NOTE: For Shoko Server, the `daIly` is UNSTABLE for a reason. You need to update the container AND the web UI daily to have the latest features, and even that might not save you from stuff breaking, so use it at your own risk.
+### NOTE: For Shoko Server, the `daily` version is UNSTABLE for a reason. You need to update the container AND the web UI daily to have the latest features, and even that might not save you from stuff breaking, so use it at your own risk.
 
 ### DISCLAIMER: I wouldn't AUTO-UPDATE the daily version.
 
