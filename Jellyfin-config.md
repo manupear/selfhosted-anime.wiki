@@ -26,6 +26,8 @@ Once you've restarted Jellyfin and successfully connected the plugin to Shoko _(
 
 Now let's manage our libraries to accept all metadata from Shoko:
 
+### NOTE: You can use other metadata extensions too, my picks are `AniDB` (even if it's reduntant) and `AniList`. I suggest using them only if you need to. (Don't forget to modify the settings below accordingly, ☑️ the ones you want to use.)
+
 [[images/jellyfin-managelibraries.png]]
 
 These are the settings I will modify for both the `Anime Shows` medialibrary and the `Anime Movies` one:
@@ -37,7 +39,6 @@ These are the settings I will modify for both the `Anime Shows` medialibrary and
     - Metadata downloaders (TV Shows): `☑️ Shoko`, **Disable everything else**
     - Metadata downloaders (Seasons): `☑️ Shoko`, **Disable everything else**
     - Metadata downloaders (Episodes): `☑️ Shoko`, **Disable everything else**
-    - Metadata savers: `☑️ Nfo`
     - Image fetchers (TV Shows): `☑️ Shoko`, **Disable everything else**
     - Image fetchers (Seasons): `☑️ Shoko`, **Disable everything else**
     - Image fetchers (Episodes): `☑️ Shoko`, **Disable everything else**
@@ -47,7 +48,6 @@ These are the settings I will modify for both the `Anime Shows` medialibrary and
     - `☑️ Prefer embedded titles over filenames`
     - `☑️ Automatically add to collection`
     - Metadata downloaders (Movies): `☑️ Shoko`, **Disable everything else**
-    - Metadata savers: `☑️ Nfo`
     - Image fetchers (Movies): `☑️ Shoko`, **Disable everything else**
 
 After this, in the same menu as above:
