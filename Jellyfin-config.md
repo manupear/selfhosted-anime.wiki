@@ -49,3 +49,11 @@ These are the settings I will modify for both the `Anime Shows` medialibrary and
     - Metadata downloaders (Movies): `☑️ Shoko`, **Disable everything else**
     - Metadata savers: `☑️ Nfo`
     - Image fetchers (Movies): `☑️ Shoko`, **Disable everything else**
+
+After this, in the same menu as above:
+
+- hit `Scan library`
+  - under `Refresh mode`
+    - select `Search for missing metadata` and `☑️ Replace existing images`
+
+and you should be done! You can now watch your stuff in peace.
