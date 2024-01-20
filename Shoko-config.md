@@ -1,4 +1,4 @@
-## Initial considerations
+## Initial configuration
 
 Before you set up Shoko Server, let's install Shoko Desktop, you can download it [here](https://shokoanime.com/downloads/). Don't open it for now, we'll configure it later.
 
@@ -6,10 +6,6 @@ Before you set up Shoko Server, let's install Shoko Desktop, you can download it
   - The people on the discord are very active and they will help, but be sure to read the pins and search in the support channel if your topic has been asked before.
 
 ### NOTE: Shoko Desktop can also run on a different machine, as long as it can connect to Shoko Server, it will work.
-
----
-
-## Initial configuration
 
 Follow the steps on the Shoko website to run the first setup and **STOP** when you arrive at the [Import Folders](https://docs.shokoanime.com/server/setup/).
 
@@ -43,15 +39,23 @@ Now that you have Shoko opened, head into the `Settings` and change the `Other O
 
 [[images/shoko-unstable.png]]
 
-- CLOSE the page, open a new one and connect to the server again, you should now have the new UI.
+- **CLOSE** the page, open a new one and connect to the server again, you should now have the new UI.
 
-### NOTE: It is UNSTABLE for a reason. You need to update the container AND the web UI daily to have the latest features and not break anything. You can use the Stable version, but it is a bit old now and I prefer the new one even with the jank.
+### NOTE: It is UNSTABLE for a reason. You need to update the container AND the web UI daily to have the latest features, and even that might not save you from stuff breaking, so use it at your own risk.
+
+### DISCLAIMER: I wouldn't AUTO-UPDATE the daily version.
+
+### You can use the Stable version, just note that the menus are going to differ from the ones in the following instructions.
 
 Go to the top right and click the gear icon to go into the `Options`, then go to the `Import` section and tick everything there so everything is enabled.
 
 [[images/shoko-importoptions.png]]
 
 Under the `AniDB` submenu, put the `UDP API Key` found [here](https://anidb.net/user/setting) (under `Account`) in the `AVDump Key` slot on Shoko, you will use this key to do AVDumps of unrecognized files. There's more info on the discord and on AniDB itself, **I would advise you read it before doing anything with unrecognized files.**
+
+Before moving to Shoko Desktop, you need to install the [LuaRenamer](https://github.com/Mik1ll/LuaRenamer) plugin. Just follow the **installation steps** on the page.
+
+### Make sure this plugin is present otherwise your files won't get renamed and moved to the right directories.
 
 ---
 
@@ -168,10 +172,10 @@ subfolder = { animename }
 
 - This is where the name you've modified before matters, modify the `-- CUSTOM CONDITION HERE --` with the relevant names, same as the ones in Shoko.
 
-Click on `Run this script when importing files into collection` and click `Save`. It should look like this:
+Click on `Run this script when importing files into collection`, make sure you've selected `LuaRenamer` from the drop-down menu and **DONT'T FORGET** to click `Save`. It should look like this:
 
 [[images/shoko-desktop.png]]
 
 And you should be set! Only Jellyfin is missing, at this point you could already try to download an anime and test if everything works thus far (with Autobrr too if you're lucky to catch a release).
 
-- **Don't forget to check if hardlinks are working.**
+- **Don't forget to [check](https://trash-guides.info/Hardlinks/Check-if-hardlinks-are-working/) if hardlinks are working.**

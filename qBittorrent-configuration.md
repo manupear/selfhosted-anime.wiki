@@ -1,4 +1,4 @@
-## Initial considerations
+## Initial configuration
 
 Once the container is running, log in the UI with the username and password provided **in the container logs**, **don't forget to change them later**!
 
@@ -15,15 +15,12 @@ Connection to localhost (127.0.0.1) 8080 port [tcp/http-alt] succeeded!
 [ls.io-init] done.
 ```
 
----
-
-## Initial configuration
-
 Your will have to apply the following configurations in the `Options`.
 
 [[images/qbittorrent-config.png]]
 
 - When adding a torrent: ☑️ **Delete .torrent files afterwards**
+- ☑️ **Pre-allocate disk space for all files**
 - `Saving management` section
   - Default Torrent Management Mode: `Automatic`
   - When Torrent Category changed: `Relocate torrent`
@@ -84,7 +81,7 @@ for x in zip(allowed_folders, dest_folders):
         print(f"is this correct? {command}")
 ```
 
-### NOTE: This script needs to be imported in the qBittorrent volume.
+### NOTE: This script needs to be imported in the qBittorrent volume. Also, when it runs, you can check its logs by doing `docker logs -f qbittorrent`.
 
 By default, it should exist in this folder `/var/lib/docker/volumes/qbittorrent-volume/_data/qBittorrent`, but if you want to check your volume mountpoint you can do:
 
