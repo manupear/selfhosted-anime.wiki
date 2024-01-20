@@ -35,17 +35,15 @@ In the end, it will look like this:
 
 ## Internal Shoko Server config
 
+## # Follow the next couple of steps ONLY if you're using the `daily` tag.
+
 Now that you have Shoko opened, head into the `Settings` and change the `Other Options > Update Channel` to `Unstable` and then click on the button above close to the `WebUI Version` that says `Update available.`
 
 [[images/shoko-unstable.png]]
 
 - **CLOSE** the page, open a new one and connect to the server again, you should now have the new UI.
 
-### NOTE: It is UNSTABLE for a reason. You need to update the container AND the web UI daily to have the latest features, and even that might not save you from stuff breaking, so use it at your own risk.
-
-### DISCLAIMER: I wouldn't AUTO-UPDATE the daily version.
-
-### You can use the Stable version, just note that the menus are going to differ from the ones in the following instructions.
+---
 
 Go to the top right and click the gear icon to go into the `Options`, then go to the `Import` section and tick everything there so everything is enabled.
 

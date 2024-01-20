@@ -124,6 +124,12 @@ networks:
     driver: bridge
 ```
 
+### NOTE: For Shoko Server, the `daIly` is UNSTABLE for a reason. You need to update the container AND the web UI daily to have the latest features, and even that might not save you from stuff breaking, so use it at your own risk.
+
+### DISCLAIMER: I wouldn't AUTO-UPDATE the daily version.
+
+### You can use the `latest` tag to get the latest `Stable` version, just note that the menus are going to differ from the ones in the following instructions, also you'll miss some functionalities of the `daily` version.
+
 This will get you started and get your containers up and running, but we have to **configure** them for the magic to work.
 
 You can move to the [Qbittorrent configuration](https://github.com/shyonae/selfhosted-anime/wiki/qBittorrent-configuration).
