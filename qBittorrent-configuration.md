@@ -1,3 +1,5 @@
+## Initial considerations
+
 Once the container is running, log in the UI with the username and password provided **in the container logs**, **don't forget to change them later**!
 
 - Example output of `docker logs -f qbittorrent`
@@ -13,6 +15,10 @@ Connection to localhost (127.0.0.1) 8080 port [tcp/http-alt] succeeded!
 [ls.io-init] done.
 ```
 
+---
+
+## Initial configuration
+
 Your will have to apply the following configurations in the `Options`.
 
 [[images/qbittorrent-config.png]]
@@ -27,6 +33,8 @@ Your will have to apply the following configurations in the `Options`.
   - ☑️ Keep incomplete torrents in: `/storage/downloads/torrents/temp` (change it to your own)
 
 ---
+
+## External hardlink script configuration
 
 Scroll a bit down, and you will find the `Run external program` section, here we'll make use of a custom script created by a good friend of mine, so shoutout to Bestfast.
 
@@ -96,13 +104,15 @@ docker volume inspect qbittorrent-volume # or your own volume name
 
 ---
 
+## Category configuration
+
 You'll then need to create the two categories listed in the script:
 
 [[images/qbittorrent-categories.png]]
 
 [[images/qbittorrent-edit-category.png]]
 
-## IMPORTANT! When downloading manually, be sure to set the category!
+# IMPORTANT! When downloading manually, be sure to set the category!
 
 ### NOTE: if you don't like the names "tv-anime" and "movies-anime", be sure to change EVERYTHING that mentions these two names accordingly. This goes for categories, folders, references in scripts, references in the following pages and so on.
 

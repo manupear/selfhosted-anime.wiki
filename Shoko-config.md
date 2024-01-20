@@ -1,4 +1,4 @@
-### First considerations
+## Initial considerations
 
 Before you set up Shoko Server, let's install Shoko Desktop, you can download it [here](https://shokoanime.com/downloads/). Don't open it for now, we'll configure it later.
 
@@ -9,7 +9,7 @@ Before you set up Shoko Server, let's install Shoko Desktop, you can download it
 
 ---
 
-### Initial configuration
+## Initial configuration
 
 Follow the steps on the Shoko website to run the first setup and **STOP** when you arrive at the [Import Folders](https://docs.shokoanime.com/server/setup/).
 
@@ -37,7 +37,7 @@ In the end, it will look like this:
 
 ---
 
-### Internal Shoko Server config
+## Internal Shoko Server config
 
 Now that you have Shoko opened, head into the `Settings` and change the `Other Options > Update Channel` to `Unstable` and then click on the button above close to the `WebUI Version` that says `Update available.`
 

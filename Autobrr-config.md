@@ -1,3 +1,5 @@
+## Initial considerations
+
 Once the container is up and running, create an admin user and proceed with the login.
 
 ### A lot of configurations are specific to indexers and while I will explain how to create some sample filters, I advise you read the [official docs](https://autobrr.com/introduction) for everything else.
@@ -10,7 +12,9 @@ After adding an indexer, you also have to add its `IRC`. Same points as before t
 
 - You also have `Feeds` but I don't have any indexers that use them.
 
-***
+---
+
+## Client configuration
 
 Now you need to add a client, we'll use qBittorrent. Had over to the `Clients` sub-menu and `Add new client`.
 
@@ -21,6 +25,8 @@ Now you need to add a client, we'll use qBittorrent. Had over to the `Clients` s
 Make sure to `Test` it and then `Create`.
 
 ---
+
+## Filter configuration
 
 Now you can head into the `Filters` menu and add some. On the top right you can import them too, which we're going to do to make our lives easier.
 
