@@ -15,6 +15,8 @@ Connection to localhost (127.0.0.1) 8080 port [tcp/http-alt] succeeded!
 [ls.io-init] done.
 ```
 
+### NOTE: If you can't log in the `qBittorrentVPN` WebUi with `user: admin / password: adminadmin`, follow [these steps](https://github.com/binhex/arch-qbittorrentvpn/issues/208#issuecomment-1823028459).
+
 Your will have to apply the following configurations in the `Options`.
 
 [[images/qbittorrent-config.png]]
@@ -35,7 +37,7 @@ Your will have to apply the following configurations in the `Options`.
 
 Scroll a bit down, and you will find the `Run external program` section, here we'll make use of a custom script created by a good friend of mine, so shoutout to Bestfast.
 
-- ☑️ Run external program on torrent finished: `python3 /config/qBittorrent/hardlinks.py "%F" "%L"`
+- ☑️ Run external program on torrent finished: `python /config/qBittorrent/hardlinks.py "%F" "%L"`
 
 The script is the following and is called `hardlinks.py`:
 
@@ -81,9 +83,9 @@ for x in zip(allowed_folders, dest_folders):
         print(f"is this correct? {command}")
 ```
 
-### NOTE: This script needs to be imported in the qBittorrent volume. Also, when it runs, you can check its logs by doing `docker logs -f qbittorrent`.
+### NOTE: This script needs to be imported in the qBittorrent volume. Also, when it runs, you can check its logs by doing `docker logs -f qbittorrent` (doesn't work on the qBitVPN container).
 
-By default, it should exist in this folder `/var/lib/docker/volumes/qbittorrent-volume/_data/qBittorrent`, but if you want to check your volume mountpoint you can do:
+By default, it should exist in this folder `/var/lib/docker/volumes/qbittorrent-volume/_data/qBittorrent` (corresponds `/config/qBittorrent` internally), but if you want to check your volume mountpoint you can do:
 
 ```
 docker volume inspect qbittorrent-volume # or your own volume name
