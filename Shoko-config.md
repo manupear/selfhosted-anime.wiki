@@ -1,6 +1,6 @@
 ## Initial configuration
 
-Before you set up Shoko Server, let's install Shoko Desktop, you can download it [here](https://shokoanime.com/downloads/) (Download either `Daily` or `Stable` based on what version of Shoko Server you chose to use). Don't open it for now, we'll configure it later.
+Before you set up Shoko Server, let's install Shoko Desktop, you can download it [here](https://shokoanime.com/downloads/) **(Download either `Daily` or `Stable` based on what version of Shoko Server you chose to use)**. Don't open it for now, we'll configure it later.
 
 - Shoko Desktop is a native Windows application, but there is a way to run it on Linux. Join their [discord](https://discord.com/invite/vpeHDsg) and check this [message](https://discord.com/channels/96234011612958720/96235819366371328/1153877244582821888).
   - The people on the discord are very active and they will help, but be sure to read the pins and search in the support channel if your topic has been asked before.
